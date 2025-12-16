@@ -14,8 +14,7 @@
 ### Setup
 
 ```bash
-# Clone or navigate to the project directory
-cd "c:\Users\hp\OneDrive - K L University\Desktop\HCI\newproject\newproject"
+
 
 # Install all dependencies
 pip install -r requirements.txt
