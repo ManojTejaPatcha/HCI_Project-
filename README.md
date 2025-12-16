@@ -70,8 +70,9 @@ Select option: 3
 
 **Access:**
 - Server runs at `http://<your-IP>:5000`
-- Scan the user's QR code to view their profile on mobile
+- Scan the user's QR code to view their profile on mobile(Should be on the same wifi network)
 - View gesture snapshots, order history, and usage statistics
+
 
 ---
 
