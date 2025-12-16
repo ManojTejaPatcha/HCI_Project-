@@ -1,0 +1,45 @@
+[
+  {
+    "timestamp": "2025-12-16 00:25:37",
+    "items": [
+      {
+        "name": "Burger",
+        "price": 5.99,
+        "description": "Beef burger with cheese"
+      },
+      {
+        "name": "Salad",
+        "price": 4.99,
+        "description": "Fresh garden salad"
+      }
+    ],
+    "total": 10.98,
+    "gestures_used": [
+      {
+        "gesture": "Select",
+        "context": "Start menu",
+        "timestamp": "2025-12-16 00:25:13"
+      },
+      {
+        "gesture": "Select",
+        "context": "Selected Burger",
+        "timestamp": "2025-12-16 00:25:20"
+      },
+      {
+        "gesture": "Next",
+        "context": "Skipped Pizza",
+        "timestamp": "2025-12-16 00:25:26"
+      },
+      {
+        "gesture": "Select",
+        "context": "Selected Salad",
+        "timestamp": "2025-12-16 00:25:31"
+      },
+      {
+        "gesture": "Select",
+        "context": "Completed order",
+        "timestamp": "2025-12-16 00:25:37"
+      }
+    ]
+  }
+]
