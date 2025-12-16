@@ -4,6 +4,78 @@
 
 ---
 
+## Installation
+
+### Prerequisites
+- Python 3.9 or higher
+- Webcam (for gesture recognition)
+- pip (Python package manager)
+
+### Setup
+
+```bash
+# Clone or navigate to the project directory
+cd "c:\Users\hp\OneDrive - K L University\Desktop\HCI\newproject\newproject"
+
+# Install all dependencies
+pip install -r requirements.txt
+```
+
+---
+
+## How to Run
+
+Run the main application:
+
+```bash
+python main.py
+```
+
+This will display a menu with three options:
+
+### Option 1: Onboard a New User
+Registers a new user and trains their personalized gesture model.
+
+```
+Select option: 1
+```
+
+**Steps:**
+1. Enter your name when prompted
+2. Record 5 gestures by pressing `r` for each:
+   - **Select** – Add item to order
+   - **Confirm** – Start menu / confirm action
+   - **Cancel** – Cancel order / logout
+   - **Next** – Skip to next item
+   - **Checkout** – Complete order
+3. A QR code will be saved to `data/users/<UUID>/qrcode.png`
+
+### Option 2: Run Kiosk Mode
+Starts the gesture-controlled kiosk interface.
+
+```
+Select option: 2
+```
+
+**Usage:**
+- Scan QR code to authenticate, or press `l` to load the last user
+- Use your trained gestures to navigate the menu
+- Keyboard fallbacks available for testing
+
+### Option 3: Start Profile Server
+Launches the Flask web server to view user profiles on mobile.
+
+```
+Select option: 3
+```
+
+**Access:**
+- Server runs at `http://<your-IP>:5000`
+- Scan the user's QR code to view their profile on mobile
+- View gesture snapshots, order history, and usage statistics
+
+---
+
 ## Project File Structure
 
 ```
